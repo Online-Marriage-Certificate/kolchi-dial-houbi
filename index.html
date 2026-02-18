@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Online Marriage Ceremony – Achraf ❤️ Imane</title>
+    <meta
+      name="description"
+      content="A romantic, playful single-page online wedding ceremony for Achraf and Imane."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script defer src="./script.js"></script>
+  </head>
+
+  <body>
+    <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <div class="brand" aria-label="Site title">
+        <span class="brand__title">Online Marriage Ceremony</span>
+        <span class="brand__names">Achraf <span aria-hidden="true">❤️</span> Imane</span>
+      </div>
+
+      <div class="topbar__actions" aria-label="Controls">
+        <button id="themeToggle" class="btn btn--glass" type="button" aria-pressed="false">
+          <span class="btn__icon" aria-hidden="true">☾</span>
+          <span class="btn__text">Night: Off</span>
+        </button>
+
+        <button id="musicToggle" class="btn btn--glass" type="button" aria-pressed="false">
+          <span class="btn__icon" aria-hidden="true">♪</span>
+          <span class="btn__text">Music: Off</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div id="petalsLayer" class="petals-layer" aria-hidden="true"></div>
+      <div id="heartsLayer" class="hearts-layer" aria-hidden="true"></div>
+
+      <section class="section hero" id="hero">
+        <div class="container">
+          <p class="eyebrow reveal">Tonight, the internet is our aisle.</p>
+          <h1 class="title title--xl reveal">Welcome to Our Online Wedding Ceremony</h1>
+          <p class="subtitle reveal">From Morocco 🇲🇦 to Italy 🇮🇹 – Love Has No Distance</p>
+
+          <div class="hero__actions reveal">
+            <button id="startCeremony" class="btn btn--primary" type="button">
+              Start the Ceremony
+            </button>
+            <a class="btn btn--ghost" href="#contract">Skip to the contract</a>
+          </div>
+
+          <div class="hero__cards reveal">
+            <article class="card">
+              <h3 class="card__title">Dress code</h3>
+              <p class="card__text">
+                Soft smiles, brave hearts, and a little drama (the romantic kind).
+              </p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Guest list</h3>
+              <p class="card__text">Two souls, one connection, and a thousand tiny moments.</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Vibe</h3>
+              <p class="card__text">
+                Cinematic, tender, playful. Like a love story with good lighting.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero__glow" aria-hidden="true"></div>
+      </section>
+
+      <section class="section" id="story">
+        <div class="container">
+          <h2 class="title reveal">Our Story</h2>
+          <p class="lead reveal">
+            We learned how to love across time zones — turning missed calls into inside jokes,
+            late nights into comfort, and distance into proof. Morocco holds one heartbeat, Italy
+            holds the other… and somehow the same feeling reaches both. This ceremony is small,
+            silly, and sincere: a promise to keep choosing each other, even when the map says “far.”
+          </p>
+          <div class="divider reveal" role="separator" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="section" id="moments">
+        <div class="container">
+          <h2 class="title reveal">Moments for Us</h2>
+          <p class="subtitle reveal">Tiny dates. Big feelings. The kind of memories that glow.</p>
+
+          <ol class="timeline reveal">
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__card">
+                <div class="timeline__when">Night of 10/07/2025</div>
+                <div class="timeline__what">First time we spoke on Instagram.</div>
+                <div class="timeline__note">One message… and suddenly the night had a soundtrack.</div>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <div class="timeline__dot" aria-hidden="true"></div>
+              <div class="timeline__card">
+                <div class="timeline__when">19/0/2025</div>
+                <div class="timeline__what">We got into the relationship.</div>
+                <div class="timeline__note">Officially “us”. Unofficially, forever.</div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="vows">
+        <div class="container">
+          <h2 class="title reveal">Mini Vows</h2>
+          <p class="subtitle reveal">Two promises. One “always”. A little bit of playful seriousness.</p>
+
+          <div class="vows-grid reveal" role="list">
+            <article class="vow-card" role="listitem">
+              <h3 class="vow-card__title">Achraf</h3>
+              <p class="vow-card__text">I promise to love you loudly, even from far away.</p>
+              <p class="vow-card__text">And to bring calm… right after I bring jokes.</p>
+            </article>
+
+            <article class="vow-card" role="listitem">
+              <h3 class="vow-card__title">Imane</h3>
+              <p class="vow-card__text">I promise to be your home in every language.</p>
+              <p class="vow-card__text">And to demand chocolate… with love, respectfully.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="proposal">
+        <div class="container">
+          <h2 class="title reveal">The Proposal</h2>
+          <p class="quote reveal">
+            “Imane, will you accept to be my online wife for fun but forever in my heart?”
+          </p>
+
+          <div class="proposal__actions reveal">
+            <button id="btnYes" class="btn btn--primary" type="button">YES 💍</button>
+            <button id="btnChoco" class="btn btn--ghost" type="button">
+              I need chocolate first 🍫
+            </button>
+          </div>
+
+          <div id="proposalResult" class="result" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="contract">
+        <div class="container">
+          <h2 class="title reveal">Terms &amp; Conditions of Being My Wife</h2>
+          <div class="contract reveal">
+            <ul class="clauses">
+              <li>Unlimited hugs when physically available.</li>
+              <li>Maximum 30 minutes of silent treatment allowed (extensions require kisses).</li>
+              <li>Mandatory random “I love you” messages — especially on ordinary days.</li>
+              <li>Annual romantic trip Italy–Morocco treaty (signed by the universe and our passports).</li>
+            </ul>
+
+            <form id="signatureForm" class="signatures" autocomplete="off">
+              <div class="sig">
+                <label class="sig__label" for="sigHusband">Signature of Husband: Achraf</label>
+                <input
+                  id="sigHusband"
+                  name="sigHusband"
+                  class="sig__input"
+                  type="text"
+                  inputmode="text"
+                  placeholder="Achraf"
+                />
+              </div>
+              <div class="sig">
+                <label class="sig__label" for="sigWife">Signature of Wife: Imane</label>
+                <input
+                  id="sigWife"
+                  name="sigWife"
+                  class="sig__input"
+                  type="text"
+                  inputmode="text"
+                  placeholder="Imane"
+                />
+              </div>
+
+              <div class="signatures__actions">
+                <button id="btnSign" class="btn btn--primary" type="submit">Sign with Love</button>
+                <button id="btnDownloadCert" class="btn btn--ghost" type="button">
+                  Download PDF Certificate
+                </button>
+                <span id="signedStamp" class="stamp" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section finale" id="finale">
+        <div class="container">
+          <h2 class="title title--xl reveal">Officially Married on the Internet Since 2026</h2>
+          <p class="meta reveal">
+            Ceremony date:
+            <time datetime="2026-02-18">February 18, 2026</time>
+            <span class="meta__dot" aria-hidden="true">•</span>
+            <span id="marriedFor" class="meta__live" aria-live="polite"></span>
+          </p>
+          <p class="subtitle reveal">
+            A playful promise, a serious feeling — and a lifetime of “us” loading…
+          </p>
+          <a class="btn btn--primary reveal" href="#hero">Rewatch the intro</a>
+        </div>
+        <div class="finale__hearts" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__text">Made with soft hearts, warm light, and zero distance — Achraf ❤️ Imane.</p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
